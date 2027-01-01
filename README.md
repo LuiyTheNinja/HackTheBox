@@ -1,40 +1,43 @@
 <div align="center">
 
-<!-- Header Banner / Logo -->
+<!-- Header Banner -->
 <img src="https://shields.io" alt="HackTheBox Banner" height="45"/>
 
 <br><br>
 
-<!-- Dynamic Repo & Focus Badges -->
-![Focus](https://shields.io)
-![Academy](https://shields.io)
-![Custom Boxes](https://shields.io)
-![Custom Tools](https://shields.io)
-![License](https://shields.io)
+<!-- Clickable HTB & GitHub Profile Badges -->
+<a href="https://profile.hackthebox.com/profile/01a1a7cb-8798-7187-9c45-306d3b3fa53f">
+  <img src="https://shields.io" alt="HTB Profile" />
+</a>
+<a href="https://github.com">
+  <img src="https://shields.io" alt="GitHub Profile" />
+</a>
+<img src="https://shields.io" alt="Focus" />
 
-<br>
+<br><br>
 
-**A centralized offensive security portfolio documenting Hack The Box walkthroughs, custom-engineered vulnerable lab environments ("boxes"), and purpose-built reconnaissance/exploitation tooling.**
+**A centralized offensive security portfolio by [@LuiyTheNinja](https://github.com) documenting [Hack The Box](https://profile.hackthebox.com/profile/01a1a7cb-8798-7187-9c45-306d3b3fa53f) walkthroughs, custom-engineered vulnerable lab environments ("boxes"), and purpose-built reconnaissance & exploitation tooling.**
 
 </div>
 
 ---
 
-## 📊 Live Hack The Box Activity & Stats
+## 📊 Hack The Box Activity & Repo Tracker
 
 <div align="center">
 
-<!-- Live HTB Profile Card (Replace <YOUR_HTB_USER_ID> with your numeric HTB Profile ID) -->
-<a href="https://app.hackthebox.com/public/users/LuiyTheNinja">
-  <img src="https://htbbadge.techLuiyTheNinja" alt="Hack The Box Stats" />
+<!-- Clickable Live Profile Portal & Repo Progress Badges -->
+<a href="https://profile.hackthebox.com/profile/01a1a7cb-8798-7187-9c45-306d3b3fa53f">
+  <img src="https://shields.io" alt="Verify HTB Profile" />
 </a>
 
-<br>
+<br><br>
 
-<!-- Progress Trackers (Update numbers manually or via GitHub Actions) -->
-![Modules Completed](https://shields.io)
-![Machines Pwned](https://shields.io)
-![Challenges Solved](https://shields.io)
+<img src="https://shields.io" alt="Academy Writeups" />
+<img src="https://shields.io" alt="Machines Pwned" />
+<img src="https://shields.io" alt="Custom Boxes" />
+<img src="https://shields.io" alt="Custom Tools" />
+<img src="https://shields.io" alt="Last Commit" />
 
 </div>
 
@@ -42,17 +45,25 @@
 
 ---
 
-## 🛠️ Tech Stack & Arsenal
+## 🛠️ Tech Stack & Offensive Arsenal
 
 <div align="center">
 
-![Python](https://shields.io)
-![Bash](https://shields.io)
-![Linux](https://shields.io)
-![Kali](https://shields.io)
-![Docker](https://shields.io)
-![Wireshark](https://shields.io)
-![Git](https://shields.io)
+<img src="https://jsdelivr.net" width="36" height="36" alt="Python" /> &nbsp;&nbsp;
+<img src="https://jsdelivr.net" width="36" height="36" alt="Rust" /> &nbsp;&nbsp;
+<img src="https://jsdelivr.net" width="36" height="36" alt="C++" /> &nbsp;&nbsp;
+<img src="https://jsdelivr.net" width="36" height="36" alt="Bash" /> &nbsp;&nbsp;
+<img src="https://jsdelivr.net" width="36" height="36" alt="Linux" /> &nbsp;&nbsp;
+<img src="https://jsdelivr.net" width="36" height="36" alt="Docker" /> &nbsp;&nbsp;
+<img src="https://jsdelivr.net" width="36" height="36" alt="Proxmox" /> &nbsp;&nbsp;
+<img src="https://jsdelivr.net" width="36" height="36" alt="Git" />
+
+<br><br>
+
+<img src="https://shields.io" alt="Parrot OS" />
+<img src="https://shields.io" alt="Kali Linux" />
+<img src="https://shields.io" alt="Wireshark" />
+<img src="https://shields.io" alt="Nmap" />
 
 </div>
 
@@ -71,7 +82,7 @@ HackTheBox/
 │   └── challenges/           # Web, Forensics, Crypto, & Reversing challenges
 ├── custom-boxes/             # Self-hosted vulnerable VMs, Docker labs & build scripts
 │   └── box-template/         # Dockerfiles, provisioning scripts & intended solutions
-├── tooling/                  # Custom Python/Bash scripts for recon, scanning & exploitation
+├── tooling/                  # Custom Python/Bash/Rust scripts for recon & exploitation
 │   ├── recon/                # Port scanners, service fingerprinters, packet sniffers
 │   ├── privesc/              # Automated local enumeration & persistence helpers
 │   └── utils/                # Payload generators, encoders & log parsers
@@ -86,34 +97,34 @@ HackTheBox/
 
 | Module | Section | Topic / Techniques | Status | Writeup |
 | :--- | :--- | :--- | :---: | :--- |
-| **Getting Started** | Section 844 | Linux PrivEsc (`sudo -l`, Exposed `id_rsa`) | ![Completed](https://shields.io) | [View](./writeups/academy/getting-started/844-privilege-escalation.md) |
-| *Next Module* | *Section —* | *Enumeration / Web / Active Directory* | ![In Progress](https://shields.io) | *Coming Soon* |
+| **Getting Started** | Section 844 | Linux PrivEsc (`sudo -l`, Exposed `id_rsa`) | <img src="https://shields.io" alt="Completed" /> | [View](./writeups/academy/getting-started/844-privilege-escalation.md) |
+| *Next Module* | *Section —* | *Enumeration / Web / Active Directory* | <img src="https://shields.io" alt="In Progress" /> | *Coming Soon* |
 
 ### 🖥️ Retired Machines
 
 | Machine | OS | Difficulty | Attack Vector / Key Techniques | Writeup |
 | :--- | :---: | :---: | :--- | :--- |
-| *Machine Name* | ![Linux](https://shields.io) | ![Easy](https://shields.io) | *e.g., LFI → Credential Harvesting → SUID Binary* | *Coming Soon* |
+| *Machine Name* | <img src="https://shields.io" alt="Linux" /> | <img src="https://shields.io" alt="Easy" /> | *e.g., LFI → Credential Harvesting → SUID Binary* | *Coming Soon* |
 
 ---
 
 ## 📦 Custom Boxes & Lab Builds
 
-Self-engineered vulnerable environments built to practice specific attack chains, privilege escalation vectors, and defensive detections.
+Self-engineered vulnerable environments built to practice specific attack chains, privilege escalation vectors, and defensive detections—modeled after segmented container/VM attack-defense lab architecture.
 
 | Box Name | Stack | Difficulty | Focus / Attack Chain | Source & Walkthrough |
 | :--- | :---: | :---: | :--- | :--- |
-| *Box Name* | ![Docker](https://shields.io) | ![Easy](https://shields.io) | *e.g., Misconfigured API → SSH Key Leak → Sudo Escape* | *Coming Soon* |
+| *Box Name* | <img src="https://shields.io" alt="Docker" /> | <img src="https://shields.io" alt="Easy" /> | *e.g., Misconfigured API → SSH Key Leak → Sudo Escape* | *Coming Soon* |
 
 ---
 
 ## 🛠️ Custom Tooling & Scripts
 
-Custom scripts developed to automate reconnaissance, service fingerprinting, vulnerability checks, and post-exploitation workflows.
+Custom utilities developed to automate reconnaissance, service fingerprinting, vulnerability checks, and post-exploitation workflows.
 
 | Tool / Script | Language | Category | Description | Link |
 | :--- | :---: | :---: | :--- | :--- |
-| *Tool Name* | ![Python](https://shields.io) | Recon | *Brief summary of what the script automates* | *Coming Soon* |
+| *Tool Name* | <img src="https://shields.io" alt="Python" /> | Recon | *Brief summary of what the script automates* | *Coming Soon* |
 
 ---
 
