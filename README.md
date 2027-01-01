@@ -6,7 +6,7 @@
 <br><br>
 
 <!-- Clickable HTB & GitHub Profile Badges -->
-<a href="https://profile.hackthebox.com/profile/01a1a7cb-8798-7187-9c45-306d3b3fa53f">
+<a href="https://hackthebox.com">
   <img src="https://shields.io" alt="HTB Profile" />
 </a>
 <a href="https://github.com">
@@ -16,7 +16,7 @@
 
 <br><br>
 
-**A centralized offensive security portfolio by [@LuiyTheNinja](https://github.com) documenting [Hack The Box](https://profile.hackthebox.com/profile/01a1a7cb-8798-7187-9c45-306d3b3fa53f) walkthroughs, custom-engineered vulnerable lab environments ("boxes"), and purpose-built reconnaissance & exploitation tooling.**
+**A centralized offensive security portfolio by [@LuiyTheNinja](https://github.com) documenting [Hack The Box](https://hackthebox.com) walkthroughs, custom-engineered vulnerable lab environments ("boxes"), and purpose-built reconnaissance & exploitation tooling.**
 
 </div>
 
@@ -27,7 +27,7 @@
 <div align="center">
 
 <!-- Clickable Live Profile Portal & Repo Progress Badges -->
-<a href="https://profile.hackthebox.com/profile/01a1a7cb-8798-7187-9c45-306d3b3fa53f">
+<a href="https://hackthebox.com">
   <img src="https://shields.io" alt="Verify HTB Profile" />
 </a>
 
@@ -40,6 +40,8 @@
 <img src="https://shields.io" alt="Last Commit" />
 
 </div>
+
+<br>
 
 > **Disclaimer & Ethical Use Policy:** All custom boxes, scripts, and walkthroughs in this repository are strictly for educational purposes and authorized security testing. In compliance with Hack The Box's Terms of Service, all flags, dynamic target IPs, and sensitive credentials are redacted, and writeups for active machines or non-retired challenges remain private until retirement.
 
