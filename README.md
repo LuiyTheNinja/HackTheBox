@@ -25,8 +25,8 @@
 <div align="center">
 
 <!-- Live HTB Profile Card (Replace <YOUR_HTB_USER_ID> with your numeric HTB Profile ID) -->
-<a href="https://app.hackthebox.com/public/users/<YOUR_HTB_USER_ID>">
-  <img src="https://htbbadge.tech<YOUR_HTB_USER_ID>" alt="Hack The Box Stats" />
+<a href="https://app.hackthebox.com/public/users/LuiyTheNinja">
+  <img src="https://htbbadge.techLuiyTheNinja" alt="Hack The Box Stats" />
 </a>
 
 <br>
