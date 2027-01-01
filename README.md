@@ -1,10 +1,8 @@
 # 🛡️ HackTheBox — Writeups, Custom Boxes & Security Tooling
 
-[![HTB Profile](https://shields.io)](https://hackthebox.com)
-[![GitHub](https://shields.io)](https://github.com/LuiyTheNinja)
-[![Focus](https://shields.io)](#)
+[![HTB Profile]([JOIN_BASE_URL_AND_BADGE_PATH])]([JOIN_PROFILE_BASE_AND_UUID])
 
-> **A centralized offensive security portfolio by [@LuiyTheNinja](https://github.com/LuiyTheNinja) documenting [Hack The Box](https://hackthebox.com) walkthroughs, custom-engineered vulnerable lab environments ("boxes"), and purpose-built reconnaissance & exploitation tooling.**
+> **A centralized offensive security portfolio by [@LuiyTheNinja](https://github.com) documenting [Hack The Box]([JOIN_PROFILE_BASE_AND_UUID]) walkthroughs, custom-engineered vulnerable lab environments ("boxes"), and purpose-built reconnaissance & exploitation tooling.**
 
 ---
 
@@ -12,7 +10,7 @@
 
 | Metric | Count / Status | Link / Notes |
 | :--- | :---: | :--- |
-| **HTB Profile** | `Active` | [View Live Matrix & Achievements](https://hackthebox.com) |
+| **HTB Profile** | `Active` | [View Live Matrix & Achievements]([JOIN_PROFILE_BASE_AND_UUID]) |
 | **Academy Modules Documented** | `1` | Getting Started (Section 844) |
 | **Retired Machines Pwned** | `0` | *Starting soon* |
 | **Custom Boxes Engineered** | `0` | *In development* |
