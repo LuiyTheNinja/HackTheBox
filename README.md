@@ -1,6 +1,6 @@
 # 🛡️ HackTheBox — Writeups, Custom Boxes & Security Tooling
 
-[![HTB Profile]([JOIN_BASE_URL_AND_BADGE_PATH])]([JOIN_PROFILE_BASE_AND_UUID])
+[![HTB Profile]([JOIN_BASE_URL_AND_BADGE_PATH])]([01a1a7cb-8798-7187-9c45-306d3b3fa53f])
 
 > **A centralized offensive security portfolio by [@LuiyTheNinja](https://github.com) documenting [Hack The Box]([JOIN_PROFILE_BASE_AND_UUID]) walkthroughs, custom-engineered vulnerable lab environments ("boxes"), and purpose-built reconnaissance & exploitation tooling.**
 
